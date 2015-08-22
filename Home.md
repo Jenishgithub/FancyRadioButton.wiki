@@ -1,2 +1,2 @@
 Welcome to the FancyRadioButton wiki!
-https://github.com/Jenishgithub/FancyRadioButton/blob/master/images/Untitled.jpg
+https://raw.githubusercontent.com/Jenishgithub/FancyRadioButton/master/images/Untitled.jpg
